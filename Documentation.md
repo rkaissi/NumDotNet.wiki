@@ -5,11 +5,13 @@ For the official Microsoft C# Documentation, Visit the official website: [C# Doc
 * [Vectors](https://github.com/GameGenesis/NumDotNet/wiki/Documentation#vectors)
 
 # Vectors
+A Point represents a fixed position, but a Vector represents a direction and a magnitude (for example, velocity or acceleration). Thus, the endpoints of a line segment are points but their difference is a vector; that is, the direction and length of that line segment. (Microsoft Docs)
+* [Vector2](https://github.com/GameGenesis/NumDotNet/wiki/Documentation#vector2)
+* [Vector3](https://github.com/GameGenesis/NumDotNet/wiki/Documentation#vector3)
+
 ## Vector2
 ### Description
-Representation of 2D vectors and points.
-
-This structure is used in some places to represent 2D positions and vectors (e.g. texture coordinates in a Mesh or texture offsets in Material). In the majority of other cases a Vector3 is used.
+Representation of 2D vectors and points. Represents a vector with two single-precision floating-point values.
 
 ### Static Properties
 |Property         |  Description                                                                   |
@@ -76,3 +78,6 @@ This structure is used in some places to represent 2D positions and vectors (e.g
 |operator == |  Returns true if two vectors are approximately equal.      |
 |Vector2     |  Converts a Vector3 to a Vector2.                          |
 |Vector3     |  Converts a Vector2 to a Vector3.                          |
+
+## Vector3
+Representation of 3D vectors and points. Represents a vector with three single-precision floating-point values.
