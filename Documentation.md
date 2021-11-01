@@ -1,3 +1,9 @@
+This page provides documentation of the NumDotNet Math Library.  
+For the official Microsoft C# Documentation, Visit the official website: [C# Documentation](https://docs.microsoft.com/en-us/dotnet/csharp/).
+
+## Table Of Contents
+* [Vectors](https://github.com/GameGenesis/NumDotNet/wiki/Documentation#vectors)
+
 # Vectors
 ## Vector2
 ### Description
