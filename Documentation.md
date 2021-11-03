@@ -64,7 +64,7 @@ Representation of 2D vectors and points. Represents a vector with two single-pre
 |-MoveTowards   |  Moves a point current towards target.                                         |
 |-Perpendicular |  Returns the 2D vector perpendicular to this 2D vector. The result is always rotated 90-degrees in a counter-clockwise direction for a 2D coordinate system where the positive Y axis goes up.                                          |
 |-Reflect       |  Reflects a vector off the vector defined by a normal.                         |
-|-Scale         |  Multiplies two vectors component-wise.                                        |
+|Scale         |  Multiplies two vectors component-wise.                                        |
 |-SignedAngle   |  Returns the signed angle in degrees between from and to.                      |
 |-SmoothDamp    |  Gradually changes a vector towards a desired goal over time.                  |
 
