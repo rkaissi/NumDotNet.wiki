@@ -73,7 +73,9 @@ Representation of 2D vectors and points. Represents a vector with two single-pre
 |:-----------|:-----------------------------------------------------------|
 |operator -  |  Subtracts one vector from another.                        |
 |operator *  |  Multiplies a vector by a number.                          |
+|operator *  |  Multiplies a vector by another vector.                    |
 |operator /  |  Divides a vector by a number.                             |
+|operator /  |  Divides a vector by another vector.                       |
 |operator +  |  Adds two vectors.                                         |
 |operator == |  Returns true if two vectors are approximately equal.      |
 |Vector2     |  Converts a Vector3 to a Vector2.                          |
