@@ -11,6 +11,7 @@ A Point represents a fixed position, but a Vector represents a direction and a m
 
 ## Vector2
 ### Description
+Type: `struct`  
 Representation of 2D vectors and points. Represents a vector with two single-precision floating-point values.
 
 ### Static Properties
@@ -36,10 +37,9 @@ Representation of 2D vectors and points. Represents a vector with two single-pre
 |y               |  Y component of the vector.                                |
 
 ### Constructors
-|Property|  Description                                               |
-|:-------|:-----------------------------------------------------------|
-|Vector2 |  Constructs a new vector with given x, y components.       |
-|Vector2 |  Constructs a new vector with default Vector2(0, 0) points.|
+|Property|  Description                                                   |
+|:-------|:---------------------------------------------------------------|
+|Vector2 |  Constructs a new vector with given x, y values.<br/>Constructs a new vector with given Vector2 x, y values.<br/>Constructs a new vector with given Vector3 x, y values.|
 
 ### Public Methods
 |Property    |  Description                                                      |
