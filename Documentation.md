@@ -39,7 +39,7 @@ Representation of 2D vectors and points. Represents a vector with two single-pre
 ### Constructors
 |Property|  Description                                                   |
 |:-------|:---------------------------------------------------------------|
-|Vector2 |  Constructs a new vector with given x, y values.<br/>Constructs a new vector with given Vector2 x, y values.<br/>Constructs a new vector with given Vector3 x, y values.|
+|Vector2 |  Constructs a new vector with given x, y values.<br/>Constructs a new vector with given Vector2 x, y values.<br/>Constructs a new vector with given Vector3 x, y values.<br/>Constructs a new vector with given array values<br/>(superfluous values are ignored, missing values are zero-filled).<br/>Constructs a new vector with given IEnumerable values<br/>(superfluous values are ignored, missing values are zero-filled).|
 
 ### Public Methods
 |Property    |  Description                                                      |
@@ -79,6 +79,7 @@ Representation of 2D vectors and points. Represents a vector with two single-pre
 |operator != |  Returns true if two vectors are not equal.                                 |
 |Vector2     |  Converts a Vector3 to a Vector2.                                           |
 |Vector3     |  Converts a Vector2 to a Vector3.                                           |
+|float[]     |  Converts a Vector2 to a float array (explicit).                            |
 
 ## Vector3
 Representation of 3D vectors and points. Represents a vector with three single-precision floating-point values.
